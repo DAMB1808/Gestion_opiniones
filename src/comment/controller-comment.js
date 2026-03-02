@@ -1,6 +1,6 @@
 'use strict';
 
-import Comment from './comment-model.js';
+import Comment from './model-comment.js';
 
 /* =========================
    GET COMMENTS (Paginado)

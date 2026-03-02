@@ -1,6 +1,6 @@
 'use strict';
 
-import User from './auth.model.js';
+import User from './model-auth.js';
 import jwt from 'jsonwebtoken';
 
 /* =========================

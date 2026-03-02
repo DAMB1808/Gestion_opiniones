@@ -1,6 +1,6 @@
 'use strict';
 
-import Post from './post-model.js';
+import Post from './model-post.js';
 
 /* =========================
    GET POSTS (Paginado)
