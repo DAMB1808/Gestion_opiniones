@@ -9,7 +9,7 @@ import {
     changeUserStatus
 } from './controller-user.js';
 
-import { validateJWT } from '../../middlewares/validator-user.js';
+import { validateJWT } from '../../middlewares/validate-jwt.js';
 
 const router = Router();
 

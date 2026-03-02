@@ -1,8 +1,10 @@
 'use strict';
 
 import dotenv from 'dotenv';
-import { initServer } from './configs/app.js';
-dotenv.config();
+dotenv.config(); 
 
+import { initServer } from './configs/app.js';
+
+console.log('MONGODB_URI =', process.env.MONGODB_URI);
 console.log('Iniciando servidor');
 initServer();

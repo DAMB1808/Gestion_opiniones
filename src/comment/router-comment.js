@@ -10,7 +10,7 @@ import {
   changeCommentStatus
 } from './controller-comment.js';
 
-import { validateJWT } from '../../middlewares/validator-comment.js';
+import { validateJWT } from '../../middlewares/validate-jwt.js';
 
 const router = Router();
 

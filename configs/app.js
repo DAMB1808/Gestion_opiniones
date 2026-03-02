@@ -18,11 +18,11 @@ const BASE_URL = '/gestorOpiniones/v1'; // Ajustado al proyecto actual
 
 // Configuración de los middlewares
 const middlewares = (app) => {
-    app.use(helmet()); // Protección de encabezados 
+    app.use(helmet());
+    app.use(cors(corsOptions));
     app.use(express.urlencoded({ extended: false, limit: '10mb' }));
     app.use(express.json({ limit: '10mb' }));
-    app.use(cors(corsOptions)); // Aplicación de tu configuración de CORS segura
-    app.use(morgan('dev')); // Monitorización de peticiones
+    app.use(morgan('dev'));
 }
 
 // Integración de las rutas del sistema 

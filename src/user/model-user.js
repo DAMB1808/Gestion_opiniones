@@ -1,3 +1,4 @@
+// models/User.js
 'use strict';
 
 import mongoose from 'mongoose';
@@ -13,7 +14,7 @@ const userSchema = new mongoose.Schema({
     email: {
         type: String,
         required: [true, 'El correo es obligatorio'],
-        unique: true,
+        unique: true,   
         lowercase: true,
         trim: true,
         match: [/^\S+@\S+\.\S+$/, 'Debe proporcionar un correo válido']
@@ -37,12 +38,6 @@ const userSchema = new mongoose.Schema({
 });
 
 /* =========================
-   Índices
-========================= */
-userSchema.index({ email: 1 });
-userSchema.index({ isActive: 1 });
-
-/* =========================
    Encriptar contraseña antes de guardar
 ========================= */
 userSchema.pre('save', async function (next) {
@@ -60,4 +55,7 @@ userSchema.methods.comparePassword = async function (password) {
     return await bcrypt.compare(password, this.password);
 };
 
-export default mongoose.model('User', userSchema);
+// Evitar OverwriteModelError
+const User = mongoose.models.User || mongoose.model('User', userSchema);
+
+export default User;

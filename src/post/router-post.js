@@ -10,7 +10,7 @@ import {
   changePostStatus
 } from './controller-post.js';
 
-import { validateJWT } from '../../middlewares/validator-post.js';
+import { validateJWT } from '../../middlewares/validate-jwt.js';
 
 const router = Router();
 
