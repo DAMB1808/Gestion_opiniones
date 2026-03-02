@@ -9,10 +9,10 @@ import { corsOptions } from './cors-configuration.js';
 import { dbConnection } from './db.js';
 
 // Importación de rutas (Ajustadas al Laboratorio) 
-import authRoutes from '../src/auth/auth.routes.js';
-import postRoutes from '../src/post/post.routes.js';
-import commentRoutes from '../src/comment/comment.routes.js';
-import userRoutes from '../src/user/user.routes.js';
+import authRoutes from '../src/auth/router-auth.js';
+import postRoutes from '../src/post/router-post.js';
+import commentRoutes from '../src/comment/router-comment.js';
+import userRoutes from '../src/user/router-user.js';
 
 const BASE_URL = '/gestorOpiniones/v1'; // Ajustado al proyecto actual
 
